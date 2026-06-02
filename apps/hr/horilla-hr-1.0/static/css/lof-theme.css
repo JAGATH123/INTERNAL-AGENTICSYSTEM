@@ -1,0 +1,91 @@
+/* LOF brand overrides — replaces Horilla's orange-red with LOF blue #1C4D8C */
+
+:root {
+  --lof-brand:       #1C4D8C;
+  --lof-brand-hover: #163d70;
+  --lof-brand-light: rgba(28, 77, 140, 0.10);
+  --lof-brand-border: rgba(28, 77, 140, 0.30);
+}
+
+/* Primary action buttons (was orange-red hsl(8,77%,56%)) */
+.oh-btn--secondary {
+  background-color: var(--lof-brand) !important;
+  color: #fff !important;
+}
+.oh-btn--secondary:hover,
+.oh-btn--secondary:focus,
+.oh-btn--secondary:focus-visible {
+  background-color: var(--lof-brand-hover) !important;
+  color: #fff !important;
+}
+.oh-btn--secondary:disabled {
+  background-color: var(--lof-brand) !important;
+  opacity: 0.6;
+}
+
+/* Outline variant */
+.oh-btn--secondary-ouline,
+.oh-btn--secondary-outline {
+  border-color: var(--lof-brand) !important;
+  color: var(--lof-brand) !important;
+}
+.oh-btn--secondary-ouline:hover,
+.oh-btn--secondary-outline:hover,
+.oh-btn--secondary-ouline:focus,
+.oh-btn--secondary-outline:focus {
+  background-color: var(--lof-brand) !important;
+  color: #fff !important;
+}
+
+/* Links with secondary color */
+.oh-btn--secondary-link {
+  color: var(--lof-brand) !important;
+}
+.oh-btn--secondary-link:hover {
+  color: var(--lof-brand-hover) !important;
+}
+
+/* Login page inline red button styles */
+.oh-auth .oh-btn[style*="229, 79, 56"],
+.oh-auth .oh-btn[style*="hsl(8"] {
+  background-color: var(--lof-brand-light) !important;
+  color: var(--lof-brand) !important;
+}
+
+/* Active nav items, badges, tags that use the red/orange */
+.oh-badge--secondary,
+.oh-tag--secondary {
+  background-color: var(--lof-brand-light) !important;
+  color: var(--lof-brand) !important;
+}
+
+/* Kanban red cards → blue */
+.oh-kanban-card--red,
+.oh-kanban__card--red::before {
+  background-color: var(--lof-brand-light) !important;
+  border-color: var(--lof-brand) !important;
+}
+
+/* Progress bars, checkboxes, toggles that use secondary */
+input[type="checkbox"]:checked,
+input[type="radio"]:checked {
+  accent-color: var(--lof-brand);
+}
+
+/* Any remaining hsl(8,...) inline-style overrides via class */
+.oh-switch__slider:before,
+.oh-switch input:checked + .oh-switch__slider {
+  background-color: var(--lof-brand) !important;
+}
+
+/* Sidebar active item highlight */
+.oh-sidebar__menu-item--active > a,
+.oh-sidebar__menu-item--active .oh-sidebar__menu-link {
+  color: #7BAFD4 !important;
+}
+
+/* Top navbar active link */
+.oh-navbar__menu-item--active .oh-navbar__menu-link {
+  color: var(--lof-brand) !important;
+  border-bottom-color: var(--lof-brand) !important;
+}

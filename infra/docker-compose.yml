@@ -1,0 +1,184 @@
+version: "3.9"
+
+# All secrets live in .env at project root — never hardcode values here.
+# Copy .env.example → .env and fill in before running.
+# Run from project root: docker compose -f infra/docker-compose.yml up
+
+# ── DATABASE ARCHITECTURE ────────────────────────────────────────────────────
+#
+#  ONE PostgreSQL instance, ONE database (lof_internal), multiple schemas:
+#
+#    hr         ← Horilla Django app  (employees, attendance, leave, payroll)
+#    platform   ← Platform backend    (shadow users, app permissions)
+#    feedback   ← Feedback / Kiosk    (workshops, sessions, captures)
+#    timesheet  ← TimeWise            (worklogs, leaves, notifications)
+#    syncflow   ← SyncFlow CRM        (tasks, projects, broadcasts)
+#    qc         ← QC Agent            (checklists, submissions)
+#
+#  Horilla is the SINGLE SOURCE OF TRUTH for employees and roles.
+#  Every other app authenticates via the platform backend which reads
+#  directly from the hr schema — no duplicate user tables.
+#
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+
+  # ── Single shared database ──────────────────────────────────────────────────
+  db:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB:       ${POSTGRES_DB}
+      POSTGRES_USER:     ${POSTGRES_USER}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      # Init script: create all required schemas on first boot
+      - ./scripts/init-schemas.sql:/docker-entrypoint-initdb.d/01-init-schemas.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  # ── Horilla HR ───────────────────────────────────────────────────────────────
+  # Horilla is the employee master — all other apps read identity from here.
+  # It shares the same PostgreSQL instance, using the `hr` schema.
+  hr:
+    build:
+      context: ../apps/hr/horilla-hr-1.0
+    restart: unless-stopped
+    environment:
+      # Points to the shared db, hr schema
+      DATABASE_URL:         "postgres://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}?options=-c%20search_path=hr,public"
+      ALLOWED_HOSTS:        "*"
+      CSRF_TRUSTED_ORIGINS: "http://localhost,https://${DOMAIN:-localhost}"
+      FORCE_SCRIPT_NAME:    "/hr"
+      STATIC_URL:           "/hr/static/"
+      MEDIA_URL:            "/hr/media/"
+    command: sh ./entrypoint.sh
+    volumes:
+      - hr_media:/app/media
+    depends_on:
+      db:
+        condition: service_healthy
+
+  # ── Shared Auth + Platform API ───────────────────────────────────────────────
+  # Reads from hr schema directly to validate logins — no HTTP call to Horilla.
+  backend:
+    build:
+      context: ..
+      dockerfile: platform/backend/Dockerfile
+    restart: unless-stopped
+    environment:
+      DATABASE_URL:      postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      JWT_SECRET:        ${JWT_SECRET}
+      ADMIN_PASSWORD:    ${ADMIN_PASSWORD}
+      TRAINER_PASSWORD:  ${TRAINER_PASSWORD}
+      CORS_ORIGINS:      ${CORS_ORIGINS}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+    depends_on:
+      db:
+        condition: service_healthy
+      hr:
+        condition: service_started   # hr must run migrations first so hr schema exists
+
+  # ── Internal Portal ──────────────────────────────────────────────────────────
+  portal:
+    build:
+      context: ../platform/portal
+      args:
+        NEXT_PUBLIC_API_URL: ""
+    restart: unless-stopped
+    environment:
+      BACKEND_URL: http://backend:8000
+    depends_on:
+      - backend
+
+  # ── Feedback / Kiosk ─────────────────────────────────────────────────────────
+  feedback:
+    build:
+      context: ../apps/feedback/frontend
+      args:
+        NEXT_PUBLIC_API_URL: ""
+    restart: unless-stopped
+    environment:
+      BACKEND_URL: http://backend:8000
+    depends_on:
+      - backend
+
+  # ── TimeWise Timesheet ────────────────────────────────────────────────────────
+  # Uses shared db (timesheet schema) + authenticates via platform backend SSO.
+  timesheet:
+    build:
+      context: ../apps/timesheet/frontend
+    restart: unless-stopped
+    environment:
+      NEXT_PUBLIC_BASE_PATH:   /timesheet
+      NEXT_PUBLIC_LOF_API_URL: http://backend:8000
+      DATABASE_URL:            postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      JWT_SECRET:              ${JWT_SECRET}
+      EMAIL_HOST:              ${EMAIL_HOST:-smtp.gmail.com}
+      EMAIL_PORT:              ${EMAIL_PORT:-587}
+      EMAIL_SECURE:            ${EMAIL_SECURE:-false}
+      EMAIL_USER:              ${EMAIL_USER:-}
+      EMAIL_PASS:              ${EMAIL_PASS:-}
+      ENABLE_CRON:             ${ENABLE_CRON:-true}
+      TIMEZONE:                ${TIMEZONE:-Asia/Kolkata}
+      NEXT_PUBLIC_APP_URL:     ${APP_URL:-http://localhost}
+    depends_on:
+      db:
+        condition: service_healthy
+      backend:
+        condition: service_started
+
+  # ── SyncFlow CRM ──────────────────────────────────────────────────────────────
+  # Uses shared db (syncflow schema) + authenticates via platform backend SSO.
+  syncflow:
+    build:
+      context: ../apps/syncflow/frontend
+    restart: unless-stopped
+    environment:
+      NEXT_PUBLIC_BASE_PATH:   /syncflow
+      NEXT_PUBLIC_LOF_API_URL: http://backend:8000
+      DATABASE_URL:            postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+      NEXT_PUBLIC_APP_URL:     ${APP_URL:-http://localhost}
+      GOOGLE_API_KEY:          ${GOOGLE_API_KEY:-}
+    depends_on:
+      db:
+        condition: service_healthy
+      backend:
+        condition: service_started
+
+  # ── QC Agent ─────────────────────────────────────────────────────────────────
+  # qc:
+  #   build:
+  #     context: ../apps/qc/frontend
+  #   restart: unless-stopped
+  #   environment:
+  #     NEXT_PUBLIC_LOF_API_URL: http://backend:8000
+  #     DATABASE_URL:            postgresql://${POSTGRES_USER}:${POSTGRES_PASSWORD}@db:5432/${POSTGRES_DB}
+  #   depends_on: [db, backend]
+
+  # ── Nginx Reverse Proxy ───────────────────────────────────────────────────────
+  nginx:
+    image: nginx:alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./nginx/certs:/etc/nginx/certs:ro
+    depends_on:
+      - portal
+      - feedback
+      - backend
+      - hr
+      - timesheet
+      - syncflow
+
+volumes:
+  pgdata:
+  hr_media:
+  # hr_pgdata removed — Horilla now shares the main pgdata volume

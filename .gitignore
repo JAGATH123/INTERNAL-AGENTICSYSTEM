@@ -1,16 +1,20 @@
-# ML model weights (large binary — store separately)
+# ── Secrets & Environment ─────────────────────────────────────────────────────
+.env
+platform/backend/.env
+infra/nginx/certs/*.pem
+infra/nginx/certs/*.crt
+infra/nginx/certs/*.key
+backups/
+
+# ── ML Model Weights (large binary — store separately) ────────────────────────
 *.h5
 *.onnx
 
-# Database
-backend/kiosk.db
+# ── Database ──────────────────────────────────────────────────────────────────
 *.db
+*.sqlite
 
-# Environment / secrets
-backend/.env
-.env
-
-# Python
+# ── Python ────────────────────────────────────────────────────────────────────
 __pycache__/
 *.pyc
 *.pyo
@@ -18,19 +22,28 @@ __pycache__/
 .Python
 *.egg-info/
 
-# Old project folder (not needed for deployment)
-Facial-Expression-Detection-main/
-webcam_test.py
-
-# Logs
+# ── Node / Next.js ────────────────────────────────────────────────────────────
+node_modules/
+.next/
+out/
 *.log
-C:temp*
 
-# Frontend
-frontend/.next/
-frontend/node_modules/
-frontend/out/
+# ── Apps ──────────────────────────────────────────────────────────────────────
+apps/*/frontend/.next/
+apps/*/frontend/node_modules/
+platform/portal/.next/
+platform/portal/node_modules/
 
-# OS
+# ── Horilla HR (Python venv + collected static) ───────────────────────────────
+apps/hr/**/venv/
+apps/hr/**/staticfiles/
+apps/hr/**/*.sqlite3
+
+# ── Python venvs ──────────────────────────────────────────────────────────────
+.venv/
+venv/
+
+# ── OS ────────────────────────────────────────────────────────────────────────
 .DS_Store
 Thumbs.db
+C:temp*

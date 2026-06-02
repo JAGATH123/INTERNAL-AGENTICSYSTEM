@@ -1,0 +1,6 @@
+[submodule "apps/timesheet/frontend"]
+	path = apps/timesheet/frontend
+	url = https://github.com/RanjithKumar100/TimeWise_FireBase_CRM
+[submodule "apps/syncflow/frontend"]
+	path = apps/syncflow/frontend
+	url = https://github.com/JAGATH123/Sync_Flow

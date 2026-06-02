@@ -1,0 +1,21 @@
+version: "3.9"
+
+# Uptime Kuma — self-hosted monitoring dashboard
+# Access at http://YOUR_SERVER_IP:3010 after starting
+# Monitors: portal, feedback app, backend API
+# Alerts via: email, Telegram, Slack (configure in the UI)
+#
+# Run separately from the main stack:
+#   cd monitoring && docker compose up -d
+
+services:
+  uptime-kuma:
+    image: louislam/uptime-kuma:1
+    restart: unless-stopped
+    ports:
+      - "3010:3001"
+    volumes:
+      - kuma_data:/app/data
+
+volumes:
+  kuma_data:

@@ -1,0 +1,1592 @@
+{
+  "as_of": "2026-04-28",
+  "three_months_ago": "2026-01-28",
+  "active_threshold": 5,
+  "totals": {
+    "excel_employees": 80,
+    "device_users": 95,
+    "green": 74,
+    "yellow": 3,
+    "orange": 3,
+    "gray": 15,
+    "red": 4
+  },
+  "green": [
+    {
+      "excel": {
+        "emp_id": "TRG-ADM-101-001",
+        "name": "R Usha",
+        "designation": "Payroll Executive",
+        "dept": "HR",
+        "email": "payroll@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "11",
+        "uid": 12,
+        "name": "USHA",
+        "recent_punches": 254,
+        "first_punch": "2024-09-05T13:26:21",
+        "last_punch": "2026-04-28T09:40:13"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-105-005",
+        "name": "Jarvis Ryan J",
+        "designation": "Project Manager",
+        "dept": "Creatives",
+        "email": "ryan@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "14",
+        "uid": 15,
+        "name": "JARVISRYAN",
+        "recent_punches": 434,
+        "first_punch": "2024-09-27T11:31:33",
+        "last_punch": "2026-04-26T17:27:24"
+      },
+      "score": 0.7391304347826086
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-106-006",
+        "name": "Rahul Radhakrishnan",
+        "designation": "Media Manager",
+        "dept": "Creatives",
+        "email": "rahul@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "15",
+        "uid": 16,
+        "name": "rahul radhakrishanan",
+        "recent_punches": 724,
+        "first_punch": "2024-09-30T10:31:40",
+        "last_punch": "2026-04-27T19:44:43"
+      },
+      "score": 0.8282051282051281
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-HRD-104-004",
+        "name": "Sree Saran B G",
+        "designation": "HR Specialist",
+        "dept": "HR",
+        "email": "hrspecialist@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "5",
+        "uid": 17,
+        "name": "SREE SARAN",
+        "recent_punches": 288,
+        "first_punch": "2024-08-21T20:08:08",
+        "last_punch": "2026-04-28T09:37:58"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-ADM-107-007",
+        "name": "D Karthick",
+        "designation": "Procurement Executive",
+        "dept": "Procurement",
+        "email": "adminexecutive@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "6",
+        "uid": 18,
+        "name": "KARTHICK",
+        "recent_punches": 444,
+        "first_punch": "2025-05-03T09:41:55",
+        "last_punch": "2026-04-28T09:23:47"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-HRD-108-008",
+        "name": "Aishwarya P",
+        "designation": "HR Executive",
+        "dept": "HR",
+        "email": "hrexecutive1@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "8",
+        "uid": 19,
+        "name": "AISHWARYA",
+        "recent_punches": 394,
+        "first_punch": "2024-09-04T18:39:02",
+        "last_punch": "2026-04-28T09:31:07"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-110-011",
+        "name": "P Arun Kumar",
+        "designation": "3D Artist",
+        "dept": "Creatives",
+        "email": "arun@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "19",
+        "uid": 24,
+        "name": "ARUN KUMAR P",
+        "recent_punches": 252,
+        "first_punch": "2024-11-08T12:00:54",
+        "last_punch": "2026-04-28T09:52:32"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-AUD-109-015",
+        "name": "Charu Latha D",
+        "designation": "Junior Auditor",
+        "dept": "Audit",
+        "email": "charulatha@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "24",
+        "uid": 29,
+        "name": "CHARULATHA",
+        "recent_punches": 286,
+        "first_punch": "2024-11-21T10:33:37",
+        "last_punch": "2026-04-28T09:37:52"
+      },
+      "score": 0.7391304347826086
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-115-016",
+        "name": "Manikandan M",
+        "designation": "Video Editor",
+        "dept": "Creatives",
+        "email": "manikandan@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "28",
+        "uid": 33,
+        "name": "MANIKANDAN",
+        "recent_punches": 410,
+        "first_punch": "2024-12-02T11:09:55",
+        "last_punch": "2026-04-28T09:40:12"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-AUD-109-021",
+        "name": "Athulya Ravi",
+        "designation": "Junior Auditor",
+        "dept": "Audit",
+        "email": "athulya@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "33",
+        "uid": 38,
+        "name": "ATHULYA RAVI",
+        "recent_punches": 559,
+        "first_punch": "2025-01-02T10:32:08",
+        "last_punch": "2026-04-28T09:22:37"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-FIN-113-023",
+        "name": "Kumarasan S",
+        "designation": "Accounts Executive",
+        "dept": "Finance",
+        "email": "kumarasan@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "35",
+        "uid": 40,
+        "name": "KUMARASAN",
+        "recent_punches": 484,
+        "first_punch": "2025-01-02T10:49:18",
+        "last_punch": "2026-04-28T09:53:33"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-INT-122-028",
+        "name": "Vishnu Chandiran",
+        "designation": "IT Support Engineer",
+        "dept": "IT",
+        "email": "itsupport@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "39",
+        "uid": 44,
+        "name": "VISHNU C",
+        "recent_punches": 509,
+        "first_punch": "2025-01-17T10:27:13",
+        "last_punch": "2026-04-28T09:25:59"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-FIN-113-032",
+        "name": "Monisha",
+        "designation": "Accounts Executive",
+        "dept": "Finance",
+        "email": "monisha@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "44",
+        "uid": 49,
+        "name": "MONISHA",
+        "recent_punches": 456,
+        "first_punch": "2025-01-29T10:18:10",
+        "last_punch": "2026-04-28T09:40:15"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRI-1100",
+        "name": "Haritha C",
+        "designation": "Executive Project",
+        "dept": "Projects",
+        "email": "haritha@toprockinteriors.com"
+      },
+      "device": {
+        "user_id": "113",
+        "uid": 141,
+        "name": "HARISH P",
+        "recent_punches": 362,
+        "first_punch": "2025-11-24T12:02:26",
+        "last_punch": "2026-04-28T09:32:22"
+      },
+      "score": 0.6
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-127-034",
+        "name": "Chirra Manoj Vardhan",
+        "designation": "Jr - Graphic Designer",
+        "dept": "Creatives",
+        "email": "manoj@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "46",
+        "uid": 51,
+        "name": "MANOJ",
+        "recent_punches": 655,
+        "first_punch": "2025-03-05T14:42:15",
+        "last_punch": "2026-04-27T18:54:15"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-126-035",
+        "name": "Ashwin Paulraj",
+        "designation": "Jr - Video Editor",
+        "dept": "Creatives",
+        "email": "ashwin@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "48",
+        "uid": 53,
+        "name": "ASHWIN P S",
+        "recent_punches": 436,
+        "first_punch": "2025-03-05T14:46:13",
+        "last_punch": "2026-04-28T08:50:42"
+      },
+      "score": 0.5666666666666667
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-EST-129-039",
+        "name": "Vignesh Mani Rajan C",
+        "designation": "Sr Estimator",
+        "dept": "Estimation",
+        "email": "vignesh@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "21",
+        "uid": 55,
+        "name": "VIGNESH MANI RAJAN C",
+        "recent_punches": 41,
+        "first_punch": "2024-11-13T10:30:31",
+        "last_punch": "2026-04-28T10:03:54"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-110-042",
+        "name": "Sanjeev N",
+        "designation": "3D Artist",
+        "dept": "Creatives",
+        "email": "sanjeev@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "55",
+        "uid": 61,
+        "name": "SANJEEV",
+        "recent_punches": 425,
+        "first_punch": "2025-03-17T10:33:33",
+        "last_punch": "2026-04-28T10:02:15"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-128-045",
+        "name": "Arjun Ganesh",
+        "designation": "Junior Curriculum Technologist - Aerospace",
+        "dept": "R&D",
+        "email": "arjun@laboffuture.com"
+      },
+      "device": {
+        "user_id": "57",
+        "uid": 63,
+        "name": "ARJUN GANESH",
+        "recent_punches": 375,
+        "first_punch": "2025-03-26T19:07:53",
+        "last_punch": "2026-04-28T09:29:04"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-111-046",
+        "name": "Smrithi Santhosh Nair",
+        "designation": "Junior Curriculum Developer - Space Science & Astronomy",
+        "dept": "R&D",
+        "email": "smrithi@laboffuture.com"
+      },
+      "device": {
+        "user_id": "58",
+        "uid": 64,
+        "name": "SMRITHI",
+        "recent_punches": 466,
+        "first_punch": "2025-04-02T10:09:38",
+        "last_punch": "2026-04-28T09:32:19"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-131-047",
+        "name": "Shifana Mahaboob",
+        "designation": "Junior Curriculum Technologist - Computer Science",
+        "dept": "R&D",
+        "email": "shifana@laboffuture.com"
+      },
+      "device": {
+        "user_id": "13",
+        "uid": 75,
+        "name": "SHIFANA",
+        "recent_punches": 353,
+        "first_punch": "2024-09-14T14:55:16",
+        "last_punch": "2026-04-28T09:44:07"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-131-049",
+        "name": "Katepalli Gnana Teja",
+        "designation": "Junior Curriculum Technologist - Computer Science",
+        "dept": "R&D",
+        "email": "gnanateja@laboffuture.com"
+      },
+      "device": {
+        "user_id": "63",
+        "uid": 77,
+        "name": "TEJA",
+        "recent_punches": 354,
+        "first_punch": "2025-04-15T11:24:17",
+        "last_punch": "2026-04-28T10:17:07"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-131-050",
+        "name": "Ranjith Kumar S",
+        "designation": "Junior Curriculum Technologist - Computer Science",
+        "dept": "R&D",
+        "email": "ranjith@laboffuture.com"
+      },
+      "device": {
+        "user_id": "61",
+        "uid": 78,
+        "name": "RANJITH",
+        "recent_punches": 312,
+        "first_punch": "2025-04-15T11:26:04",
+        "last_punch": "2026-04-28T10:17:10"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-PRO-133-054",
+        "name": "A Rashmiya",
+        "designation": "Procurement Executive",
+        "dept": "Procurement",
+        "email": "rashmiya@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "60",
+        "uid": 70,
+        "name": "RASHMIYA",
+        "recent_punches": 211,
+        "first_punch": "2025-04-07T10:26:30",
+        "last_punch": "2026-04-28T09:21:21"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-DES-135-056",
+        "name": "Hajara Shajeea Jawahar Ismail",
+        "designation": "Junior Architectural Designer",
+        "dept": "Design",
+        "email": "hajarashajeea@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "59",
+        "uid": 80,
+        "name": "HAJARA SHAJEEJA",
+        "recent_punches": 316,
+        "first_punch": "2025-04-15T11:28:47",
+        "last_punch": "2026-04-28T09:45:21"
+      },
+      "score": 0.5795454545454545
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-136-058",
+        "name": "Abishek T",
+        "designation": "Intern - Project Management",
+        "dept": "R&D",
+        "email": "pmo@cmis.ac.in"
+      },
+      "device": {
+        "user_id": "72",
+        "uid": 92,
+        "name": "ABISHEK",
+        "recent_punches": 841,
+        "first_punch": "2025-04-30T11:40:55",
+        "last_punch": "2026-04-27T19:13:09"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-PRO-133-064",
+        "name": "Ragul Radhakrishnan",
+        "designation": "Procurement Executive",
+        "dept": "Procurement",
+        "email": "purchase@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "42",
+        "uid": 97,
+        "name": "RAGUL",
+        "recent_punches": 9,
+        "first_punch": "2025-01-23T10:00:39",
+        "last_punch": "2026-01-28T18:39:14"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-SUP-501-068",
+        "name": "Sumathi R",
+        "designation": "Helper",
+        "dept": "Support",
+        "email": "na"
+      },
+      "device": {
+        "user_id": "7",
+        "uid": 100,
+        "name": "Sumathi Raji",
+        "recent_punches": 257,
+        "first_punch": "2024-09-04T13:24:23",
+        "last_punch": "2026-04-28T09:28:20"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-FIN-143-071",
+        "name": "Abul Kalam Azath S I",
+        "designation": "Jr Accounts Executive",
+        "dept": "Finance",
+        "email": "abulkalam@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "65",
+        "uid": 105,
+        "name": "Abul Kalam Azath S I",
+        "recent_punches": 387,
+        "first_punch": "2025-04-07T13:50:48",
+        "last_punch": "2026-04-27T18:32:40"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-145-074",
+        "name": "Samraj S",
+        "designation": "Senior Curriculum Developer - Aerospace",
+        "dept": "R&D",
+        "email": "samraj@laboffuture.com"
+      },
+      "device": {
+        "user_id": "84",
+        "uid": 110,
+        "name": "Samraj S",
+        "recent_punches": 317,
+        "first_punch": "2025-06-16T12:27:05",
+        "last_punch": "2026-04-28T09:52:21"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-146-075",
+        "name": "Naga Arjun Saravanakumar",
+        "designation": "Jr Video Editor",
+        "dept": "Creatives",
+        "email": "nagaarjun@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "85",
+        "uid": 111,
+        "name": "Naga Arjun Saravanakumar",
+        "recent_punches": 466,
+        "first_punch": "2025-06-16T12:28:13",
+        "last_punch": "2026-04-25T19:09:16"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-147-076",
+        "name": "Ravindran M",
+        "designation": "Jr Account Manager",
+        "dept": "Creatives",
+        "email": "digitalmarketing@cmis.ac.in"
+      },
+      "device": {
+        "user_id": "77",
+        "uid": 89,
+        "name": "RAVI",
+        "recent_punches": 19,
+        "first_punch": "2025-04-25T15:32:01",
+        "last_punch": "2026-02-05T18:08:28"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-148-079",
+        "name": "Rubeena Rozario",
+        "designation": "Senior Curriculum Developer – Robotics",
+        "dept": "R&D",
+        "email": "rubeena@laboffuture.com"
+      },
+      "device": {
+        "user_id": "88",
+        "uid": 115,
+        "name": "RUBEENA",
+        "recent_punches": 401,
+        "first_punch": "2025-08-07T12:32:25",
+        "last_punch": "2026-04-28T09:20:07"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-150-081",
+        "name": "A Vinoth Selva Nayagam",
+        "designation": "SEO Expert",
+        "dept": "Marketing",
+        "email": "vinoth@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "89",
+        "uid": 116,
+        "name": "vinoth",
+        "recent_punches": 481,
+        "first_punch": "2025-08-14T13:09:58",
+        "last_punch": "2026-04-28T09:26:21"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-151-082",
+        "name": "A Aswin Ramaswamy",
+        "designation": "Sales Lead",
+        "dept": "Sales",
+        "email": "aswin@laboffuture.com"
+      },
+      "device": {
+        "user_id": "90",
+        "uid": 117,
+        "name": "ASWIN",
+        "recent_punches": 255,
+        "first_punch": "2025-08-18T17:31:12",
+        "last_punch": "2026-04-27T18:33:04"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-152-083",
+        "name": "Karthikeyan Manickavel",
+        "designation": "Frontend Developer",
+        "dept": "Marketing",
+        "email": "karthikeyan@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "91",
+        "uid": 118,
+        "name": "karthikeyan",
+        "recent_punches": 558,
+        "first_punch": "2025-08-22T11:16:21",
+        "last_punch": "2026-04-28T09:40:09"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-ADM-153-088",
+        "name": "Hariharan A",
+        "designation": "Apprentice- Administrartive Support",
+        "dept": "Admin",
+        "email": "connect@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "92",
+        "uid": 119,
+        "name": "hariharan",
+        "recent_punches": 1041,
+        "first_punch": "2025-09-01T18:21:15",
+        "last_punch": "2026-04-28T09:07:52"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-133-089",
+        "name": "Jayaprakash",
+        "designation": "Senior Graphic Designer",
+        "dept": "Creatives",
+        "email": "jayaprakash@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "95",
+        "uid": 122,
+        "name": "jayaprakash",
+        "recent_punches": 692,
+        "first_punch": "2025-09-22T13:25:55",
+        "last_punch": "2026-04-25T18:31:20"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-141-090",
+        "name": "Liyana Sherin",
+        "designation": "Curriculum Technologist- Space & Astronomy",
+        "dept": "R&D",
+        "email": "liyana@laboffuture.com"
+      },
+      "device": {
+        "user_id": "94",
+        "uid": 121,
+        "name": "liyana sherin",
+        "recent_punches": 347,
+        "first_punch": "2025-09-22T13:37:54",
+        "last_punch": "2026-04-28T09:28:23"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-112-091",
+        "name": "Nilashri Kumaresan",
+        "designation": "Curriculum Technologist- Robotics",
+        "dept": "R&D",
+        "email": "nilashri@laboffuture.com"
+      },
+      "device": {
+        "user_id": "101",
+        "uid": 129,
+        "name": "nilashri",
+        "recent_punches": 407,
+        "first_punch": "2025-10-07T18:33:11",
+        "last_punch": "2026-04-28T09:41:31"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-121-092",
+        "name": "Abish D S",
+        "designation": "Graphic Designer",
+        "dept": "Creatives",
+        "email": "abish@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "96",
+        "uid": 123,
+        "name": "abish",
+        "recent_punches": 370,
+        "first_punch": "2025-10-07T13:02:44",
+        "last_punch": "2026-04-28T09:39:53"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-121-093",
+        "name": "Sathiyanarayanan",
+        "designation": "Graphic Designer",
+        "dept": "Creatives",
+        "email": "sathiyanarayanan@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "99",
+        "uid": 128,
+        "name": "sathiyanarayanan",
+        "recent_punches": 402,
+        "first_punch": "2025-10-07T13:36:02",
+        "last_punch": "2026-04-28T09:33:22"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-110-095",
+        "name": "Amal K S",
+        "designation": "3D Artist",
+        "dept": "Creatives",
+        "email": "amal@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "98",
+        "uid": 125,
+        "name": "amal",
+        "recent_punches": 365,
+        "first_punch": "2025-10-08T09:18:26",
+        "last_punch": "2026-04-20T17:32:32"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-121-097",
+        "name": "B Sanjay Kumar",
+        "designation": "Graphic Designer",
+        "dept": "Creatives",
+        "email": "sanjaykumar@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "102",
+        "uid": 130,
+        "name": "SANJAYKUMAR",
+        "recent_punches": 418,
+        "first_punch": "2025-10-13T18:41:58",
+        "last_punch": "2026-04-27T18:37:40"
+      },
+      "score": 0.748
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-121-099",
+        "name": "Muniraj G",
+        "designation": "Graphic Designer",
+        "dept": "Creatives",
+        "email": "muniraj@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "104",
+        "uid": 132,
+        "name": "muniraj",
+        "recent_punches": 330,
+        "first_punch": "2025-10-13T13:16:29",
+        "last_punch": "2026-04-28T09:45:38"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-HRD-155-100",
+        "name": "Hariprasath RV",
+        "designation": "HR Manager",
+        "dept": "HR",
+        "email": "hrmanager@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "105",
+        "uid": 133,
+        "name": "HARIPRASATH",
+        "recent_punches": 301,
+        "first_punch": "2025-10-27T19:31:17",
+        "last_punch": "2026-04-27T19:48:39"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-156-101",
+        "name": "Harish Sundhar",
+        "designation": "Sr. Project Management Officer",
+        "dept": "R&D",
+        "email": "harish@laboffuture.com"
+      },
+      "device": {
+        "user_id": "106",
+        "uid": 134,
+        "name": "HARISHSUNDHAR",
+        "recent_punches": 382,
+        "first_punch": "2025-11-03T13:51:51",
+        "last_punch": "2026-04-28T09:27:43"
+      },
+      "score": 0.8185185185185184
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-HRD-157-102",
+        "name": "Harikesavan S",
+        "designation": "Junior HR Executive",
+        "dept": "HR",
+        "email": "hrsupport@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "107",
+        "uid": 135,
+        "name": "HARIKESAVAN",
+        "recent_punches": 255,
+        "first_punch": "2025-11-06T18:36:35",
+        "last_punch": "2026-04-28T09:07:50"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-115-103",
+        "name": "Ponkarthik A",
+        "designation": "Video Editor",
+        "dept": "Creatives",
+        "email": "ponkarthik@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "108",
+        "uid": 136,
+        "name": "PONKARTHIK",
+        "recent_punches": 505,
+        "first_punch": "2025-11-10T11:08:10",
+        "last_punch": "2026-04-28T09:15:13"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-141-104",
+        "name": "Joyce Daniel",
+        "designation": "Curriculum Technologist - Space & Astronomy",
+        "dept": "R&D",
+        "email": "joyce@laboffuture.com"
+      },
+      "device": {
+        "user_id": "109",
+        "uid": 137,
+        "name": "joycedaniel",
+        "recent_punches": 510,
+        "first_punch": "2025-11-10T13:53:35",
+        "last_punch": "2026-04-28T09:11:10"
+      },
+      "score": 0.8130434782608695
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-115-105",
+        "name": "Suraj Chandra Kapri",
+        "designation": "Video Editor",
+        "dept": "Creatives",
+        "email": "suraj@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "110",
+        "uid": 138,
+        "name": "SURAJCHANDRAKAPRI",
+        "recent_punches": 552,
+        "first_punch": "2025-11-12T18:43:21",
+        "last_punch": "2026-04-28T09:20:13"
+      },
+      "score": 0.8027777777777777
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-112-106",
+        "name": "Mukeshkumar Gnanendran",
+        "designation": "Curriculum Technologist-Robotics",
+        "dept": "R&D",
+        "email": "mukeshkumar@laboffuture.com"
+      },
+      "device": {
+        "user_id": "111",
+        "uid": 139,
+        "name": "MUKESHKUMAR",
+        "recent_punches": 291,
+        "first_punch": "2025-11-17T12:15:04",
+        "last_punch": "2026-04-28T09:04:15"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-158-107",
+        "name": "P Harish",
+        "designation": "Product Designer",
+        "dept": "R&D",
+        "email": "harish.p@laboffuture.com"
+      },
+      "device": {
+        "user_id": "113",
+        "uid": 141,
+        "name": "HARISH P",
+        "recent_punches": 362,
+        "first_punch": "2025-11-24T12:02:26",
+        "last_punch": "2026-04-28T09:32:22"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-159-108",
+        "name": "Hiresh D",
+        "designation": "Curriculum Technologist - Aerospace",
+        "dept": "R&D",
+        "email": "hiresh@laboffuture.com"
+      },
+      "device": {
+        "user_id": "112",
+        "uid": 140,
+        "name": "HIRESH",
+        "recent_punches": 481,
+        "first_punch": "2025-11-24T11:28:18",
+        "last_punch": "2026-04-28T09:25:32"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-159-109",
+        "name": "Merlyn Reji",
+        "designation": "Curriculum Technologist - Aerospace",
+        "dept": "R&D",
+        "email": "merlyn@laboffuture.com"
+      },
+      "device": {
+        "user_id": "114",
+        "uid": 142,
+        "name": "MERLYNREJI",
+        "recent_punches": 294,
+        "first_punch": "2025-12-01T14:07:30",
+        "last_punch": "2026-04-28T09:39:37"
+      },
+      "score": 0.8095238095238094
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-EST-124-110",
+        "name": "Amal Sebastian James",
+        "designation": "Junior Estimator",
+        "dept": "Estimation",
+        "email": "estimator2@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "115",
+        "uid": 143,
+        "name": "AMAL SEBASTIAN JAMES",
+        "recent_punches": 427,
+        "first_punch": "2025-12-01T14:07:36",
+        "last_punch": "2026-04-28T09:46:17"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-EST-160-111",
+        "name": "Muhammed Ansar S M",
+        "designation": "Estimator",
+        "dept": "Estimation",
+        "email": "estimator1@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "116",
+        "uid": 144,
+        "name": "MUHAMMED ANSAR S M",
+        "recent_punches": 345,
+        "first_punch": "2025-12-05T15:47:34",
+        "last_punch": "2026-04-28T09:34:53"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-EST-161-113",
+        "name": "Charupriya Gurusamy",
+        "designation": "GET- MEP",
+        "dept": "Estimation",
+        "email": "mepestimator2@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "118",
+        "uid": 146,
+        "name": "CHARUPRIYAG",
+        "recent_punches": 358,
+        "first_punch": "2025-12-05T15:50:52",
+        "last_punch": "2026-04-28T09:17:19"
+      },
+      "score": 0.6233333333333333
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-162-114",
+        "name": "Moses Deva Kumar",
+        "designation": "UI  Designer",
+        "dept": "Marketing",
+        "email": "moses@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "119",
+        "uid": 147,
+        "name": "MOSES DEVA KUMAR",
+        "recent_punches": 704,
+        "first_punch": "2025-12-08T15:25:01",
+        "last_punch": "2026-04-28T09:52:18"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-112-115",
+        "name": "N.N. Nandhakumar",
+        "designation": "Curriculum Technologist - Robotics",
+        "dept": "R&D",
+        "email": "nandhakumar@laboffuture.com"
+      },
+      "device": {
+        "user_id": "120",
+        "uid": 148,
+        "name": "N.N.NANDHA KUMAR",
+        "recent_punches": 362,
+        "first_punch": "2025-12-17T11:46:14",
+        "last_punch": "2026-04-28T09:00:23"
+      },
+      "score": 0.8225806451612904
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-163-117",
+        "name": "Alageswaran G",
+        "designation": "Senior Quality Manager",
+        "dept": "R&D",
+        "email": "alageswaran@laboffuture.com"
+      },
+      "device": {
+        "user_id": "122",
+        "uid": 150,
+        "name": "ALAGESWARAN G",
+        "recent_punches": 390,
+        "first_punch": "2026-01-02T11:59:07",
+        "last_punch": "2026-04-28T09:16:42"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-144-118",
+        "name": "Hengel Kumar D",
+        "designation": "Sr. Video Editor",
+        "dept": "Creatives",
+        "email": "hengelkumar@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "123",
+        "uid": 151,
+        "name": "HENGEL KUMAR D",
+        "recent_punches": 597,
+        "first_punch": "2026-01-05T12:07:02",
+        "last_punch": "2026-04-28T09:37:04"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-CRT-121-119",
+        "name": "Silambarasan Sivakumar",
+        "designation": "Graphic Designer",
+        "dept": "Creatives",
+        "email": "silambarasan@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "124",
+        "uid": 152,
+        "name": "SILAMBARASAN SIVAKUMAR",
+        "recent_punches": 799,
+        "first_punch": "2026-01-05T12:09:16",
+        "last_punch": "2026-04-28T09:37:06"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-158-120",
+        "name": "Mohammad Naveed",
+        "designation": "Product Designer",
+        "dept": "R&D",
+        "email": "naveed@laboffuture.com"
+      },
+      "device": {
+        "user_id": "125",
+        "uid": 153,
+        "name": "MOHAMMAD NAVEED",
+        "recent_punches": 355,
+        "first_punch": "2026-01-08T11:53:12",
+        "last_punch": "2026-04-28T09:42:37"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-FIN-120-121",
+        "name": "Udit Agarwal",
+        "designation": "Accounts Manager",
+        "dept": "Finance",
+        "email": "accountsmanager@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "126",
+        "uid": 154,
+        "name": "UDITAGARWAL",
+        "recent_punches": 435,
+        "first_punch": "2026-02-03T09:40:11",
+        "last_punch": "2026-04-28T09:24:49"
+      },
+      "score": 0.8130434782608695
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-AUD-109-122",
+        "name": "Kokila R",
+        "designation": "Junior Auditor",
+        "dept": "Audit",
+        "email": "kokila@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "127",
+        "uid": 155,
+        "name": "KOKILA",
+        "recent_punches": 208,
+        "first_punch": "2026-02-09T18:33:06",
+        "last_punch": "2026-04-28T09:29:52"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-112-123",
+        "name": "Raashidha Sulthana Mohamad Nazeer",
+        "designation": "Curriculum Technologist- Robotics",
+        "dept": "R&D",
+        "email": "raashidha@laboffuture.com"
+      },
+      "device": {
+        "user_id": "128",
+        "uid": 156,
+        "name": "RAASHIDHA",
+        "recent_punches": 208,
+        "first_punch": "2026-03-09T11:50:03",
+        "last_punch": "2026-04-28T09:00:22"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-164-124",
+        "name": "Harini Ganesh B G",
+        "designation": "Intern-R&D",
+        "dept": "R&D",
+        "email": "hariniganesh@cmis.ac.in"
+      },
+      "device": {
+        "user_id": "129",
+        "uid": 157,
+        "name": "HARINI",
+        "recent_punches": 167,
+        "first_punch": "2026-03-09T11:53:53",
+        "last_punch": "2026-04-28T09:35:10"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-FIN-113-125",
+        "name": "Nandhini P",
+        "designation": "Accounts Executive",
+        "dept": "Finance",
+        "email": "nandhini@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "130",
+        "uid": 158,
+        "name": "NANDHINI",
+        "recent_punches": 200,
+        "first_punch": "2026-03-16T18:07:46",
+        "last_punch": "2026-04-28T09:28:27"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-AUD-109-126",
+        "name": "Nilofer Baanu M",
+        "designation": "Junior Auditor",
+        "dept": "Audit",
+        "email": "niloferbaanu@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "131",
+        "uid": 159,
+        "name": "niloferbaanu",
+        "recent_punches": 114,
+        "first_punch": "2026-04-01T18:39:37",
+        "last_punch": "2026-04-28T09:29:57"
+      },
+      "score": 0.7555555555555555
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-AUD-165-127",
+        "name": "Mohanasundaram",
+        "designation": "Manager - Audit",
+        "dept": "Audit",
+        "email": "mohanasundaram@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "132",
+        "uid": 160,
+        "name": "mohanasundaram",
+        "recent_punches": 133,
+        "first_punch": "2026-04-01T18:36:52",
+        "last_punch": "2026-04-28T08:52:15"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-HRD-108-128",
+        "name": "Benwin Steward J S",
+        "designation": "HR Executive",
+        "dept": "HR",
+        "email": "hrexecutive@gmail.com"
+      },
+      "device": {
+        "user_id": "133",
+        "uid": 161,
+        "name": "BENWIN",
+        "recent_punches": 84,
+        "first_punch": "2026-04-16T11:59:27",
+        "last_punch": "2026-04-28T09:50:59"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-DES-166-129",
+        "name": "S Alex",
+        "designation": "Draughtsman",
+        "dept": "Design",
+        "email": "alex@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "134",
+        "uid": 162,
+        "name": "S ALEX",
+        "recent_punches": 41,
+        "first_punch": "2026-04-20T13:15:35",
+        "last_punch": "2026-04-28T09:03:00"
+      },
+      "score": 0.95
+    },
+    {
+      "excel": {
+        "emp_id": "TRG- LOF-167-130",
+        "name": "Srishti",
+        "designation": "Media Manager",
+        "dept": "Marketing-LOF",
+        "email": "srishti@laboffuture.com"
+      },
+      "device": {
+        "user_id": "135",
+        "uid": 163,
+        "name": "SRISHTI",
+        "recent_punches": 37,
+        "first_punch": "2026-04-20T16:01:35",
+        "last_punch": "2026-04-28T09:23:53"
+      },
+      "score": 0.95
+    }
+  ],
+  "yellow": [
+    {
+      "excel": {
+        "emp_id": "TRI-0027",
+        "name": "Nijara Beham R",
+        "designation": "Accountant",
+        "dept": "Finance",
+        "email": "nijara@toprockinteriors.com"
+      },
+      "score": 0
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-LOF-131-048",
+        "name": "Jagathguru Jagadeesan",
+        "designation": "Junior Curriculum Technologist - Computer Science",
+        "dept": "R&D",
+        "email": "jagathguru@laboffuture.com"
+      },
+      "score": 0
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-DEO-140-067",
+        "name": "Mohamed Hashim Shahul Hameed",
+        "designation": "Data Entry Operator",
+        "dept": "Finance",
+        "email": "deo1@toprockglobal.com"
+      },
+      "score": 0
+    }
+  ],
+  "orange": [
+    {
+      "excel": {
+        "emp_id": "TRI-0019",
+        "name": "Murugan V",
+        "designation": "Chief Accountant",
+        "dept": "Finance",
+        "email": "muruganvelu@toprockinteriors.com"
+      },
+      "device": {
+        "user_id": "22",
+        "uid": 87,
+        "name": "MURUGANVELU",
+        "recent_punches": 0,
+        "first_punch": "2024-11-14T11:03:02",
+        "last_punch": "2025-04-26T20:09:09"
+      },
+      "score": 0.68
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-OPR-142-070",
+        "name": "Nithyanandan Kothandaraman Mudaliar",
+        "designation": "Senior Manager Operations",
+        "dept": "Operations",
+        "email": "nithyanandan@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "3",
+        "uid": 3,
+        "name": "ANAND",
+        "recent_punches": 0,
+        "first_punch": "2024-08-21T10:54:51",
+        "last_punch": "2025-10-15T13:50:10"
+      },
+      "score": 0.92
+    },
+    {
+      "excel": {
+        "emp_id": "TRG-EST-161-112",
+        "name": "M. Karthik",
+        "designation": "GET- MEP",
+        "dept": "Estimation",
+        "email": "mepestimator1@toprockglobal.com"
+      },
+      "device": {
+        "user_id": "117",
+        "uid": 145,
+        "name": "M KARTHIK",
+        "recent_punches": 0,
+        "first_punch": "2025-12-05T15:50:56",
+        "last_punch": "2026-01-14T17:29:27"
+      },
+      "score": 0.95
+    }
+  ],
+  "gray": [
+    {
+      "user_id": "2",
+      "uid": 2,
+      "name": "ABI",
+      "recent_punches": 34,
+      "first_punch": "2024-08-19T20:39:08",
+      "last_punch": "2026-02-05T19:40:03"
+    },
+    {
+      "user_id": "4",
+      "uid": 4,
+      "name": "ADMIN",
+      "recent_punches": 24,
+      "first_punch": "2024-08-21T20:04:13",
+      "last_punch": "2026-04-18T18:29:33"
+    },
+    {
+      "user_id": "23",
+      "uid": 28,
+      "name": "DR MURALI CHAIRMAN",
+      "recent_punches": 42,
+      "first_punch": "2024-11-16T14:39:44",
+      "last_punch": "2026-04-25T15:28:02"
+    },
+    {
+      "user_id": "29",
+      "uid": 34,
+      "name": "DR GOWTHAM",
+      "recent_punches": 10,
+      "first_punch": "2024-12-03T17:57:20",
+      "last_punch": "2026-04-25T17:43:36"
+    },
+    {
+      "user_id": "52",
+      "uid": 58,
+      "name": "VELUMURUGAN",
+      "recent_punches": 38,
+      "first_punch": "2025-03-13T18:54:15",
+      "last_punch": "2026-04-25T17:36:31"
+    },
+    {
+      "user_id": "17",
+      "uid": 79,
+      "name": "JAGATHUGURU",
+      "recent_punches": 500,
+      "first_punch": "2024-10-24T13:06:03",
+      "last_punch": "2026-04-28T09:43:59"
+    },
+    {
+      "user_id": "18",
+      "uid": 81,
+      "name": "gopakumar",
+      "recent_punches": 58,
+      "first_punch": "2024-11-08T11:59:31",
+      "last_punch": "2026-04-27T19:39:10"
+    },
+    {
+      "user_id": "73",
+      "uid": 85,
+      "name": "ARPIT",
+      "recent_punches": 129,
+      "first_punch": "2025-04-24T15:50:48",
+      "last_punch": "2026-04-27T22:24:14"
+    },
+    {
+      "user_id": "20",
+      "uid": 86,
+      "name": "AVANTIKA",
+      "recent_punches": 50,
+      "first_punch": "2024-11-13T10:02:46",
+      "last_punch": "2026-04-27T22:23:54"
+    },
+    {
+      "user_id": "78",
+      "uid": 88,
+      "name": "MUSHTAQ",
+      "recent_punches": 84,
+      "first_punch": "2025-04-25T15:19:45",
+      "last_punch": "2026-04-27T19:10:07"
+    },
+    {
+      "user_id": "79",
+      "uid": 90,
+      "name": "vinod",
+      "recent_punches": 249,
+      "first_punch": "2025-04-25T15:59:38",
+      "last_punch": "2026-04-27T22:24:12"
+    },
+    {
+      "user_id": "10",
+      "uid": 101,
+      "name": "MOHAMED HASIM",
+      "recent_punches": 421,
+      "first_punch": "2024-09-05T10:36:33",
+      "last_punch": "2026-04-28T09:34:54"
+    },
+    {
+      "user_id": "1",
+      "uid": 102,
+      "name": "access card",
+      "recent_punches": 661,
+      "first_punch": "2024-08-19T12:22:44",
+      "last_punch": "2026-04-27T18:57:18"
+    },
+    {
+      "user_id": "81",
+      "uid": 107,
+      "name": "nithyanadan",
+      "recent_punches": 285,
+      "first_punch": "2025-06-04T15:43:42",
+      "last_punch": "2026-04-27T21:49:54"
+    },
+    {
+      "user_id": "83",
+      "uid": 109,
+      "name": "Subash Chandra Bose S",
+      "recent_punches": 32,
+      "first_punch": "2025-06-16T12:25:59",
+      "last_punch": "2026-01-31T18:34:09"
+    }
+  ],
+  "red": [
+    {
+      "user_id": "16",
+      "uid": 21,
+      "name": "NN-16",
+      "recent_punches": 0,
+      "first_punch": "2024-10-18T17:45:25",
+      "last_punch": "2025-04-24T14:03:44"
+    },
+    {
+      "user_id": "54",
+      "uid": 60,
+      "name": "MONISH",
+      "recent_punches": 0,
+      "first_punch": "2025-03-17T10:32:23",
+      "last_punch": "2025-12-10T18:49:50"
+    },
+    {
+      "user_id": "82",
+      "uid": 108,
+      "name": "Balavigneshraj Kasi",
+      "recent_punches": 0,
+      "first_punch": "2025-06-09T18:37:34",
+      "last_punch": "2025-12-12T18:39:57"
+    },
+    {
+      "user_id": "93",
+      "uid": 120,
+      "name": "prabhanjan",
+      "recent_punches": 0,
+      "first_punch": "2025-09-08T10:54:14",
+      "last_punch": "2025-10-08T18:34:15"
+    }
+  ]
+}

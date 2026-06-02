@@ -14,6 +14,13 @@
       "runtimeArgs": ["run.py"],
       "cwd": "backend",
       "port": 8000
+    },
+    {
+      "name": "Portal",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "cwd": "portal",
+      "port": 3001
     }
   ]
 }

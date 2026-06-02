@@ -1,0 +1,36 @@
+# ML model weights (large binary — store separately)
+*.h5
+*.onnx
+
+# Database
+backend/kiosk.db
+*.db
+
+# Environment / secrets
+backend/.env
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# Old project folder (not needed for deployment)
+Facial-Expression-Detection-main/
+webcam_test.py
+
+# Logs
+*.log
+C:temp*
+
+# Frontend
+frontend/.next/
+frontend/node_modules/
+frontend/out/
+
+# OS
+.DS_Store
+Thumbs.db
